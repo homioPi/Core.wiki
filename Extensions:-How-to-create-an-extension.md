@@ -18,10 +18,12 @@ Features add new things, such as dashboard widgets or settings:
 # Hooks
 Hooks are called when a certain event occurs, for example the change of a device's value. The object called `$HOOK` (case sensitive) contains the information about the hook. The following fields are always present:
 - `string` extension_id - The id of the related extension (the extension to which the hook belongs).
-- `string` extensino - The related extension as an object.
+- `string` extension - The related extension as an object.
 - `string` hook_group - The group to which hook belongs, e.g. `devices`, `recordings` or `pages`.
 - `string` hook_type  - The type of hook, e.g. `devices/value_change`, `recordings/record` or `pages/page`.
 - `string` hook_name - The name of the folder where the hook is located.
+
+Data can be stored by using the `$HOOK->setData($YOURDATA)` method. The same data can be retrieved by using the `$hook->getData()` method.
 
 # The manifest.json file
 The `manifest.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
