@@ -2,11 +2,11 @@
 To create an extension, you need to [create a Github repository](https://docs.github.com/en/get-started/quickstart/create-a-repo). The repository needs to meet the following requirements:
 
 - The visibility must be set to public.
-- The [`homePi_extension.json`](#the-homepi_extensionjson-file) manifest file must be located in the root of repository's default branch. 
-- All [required fields](#the-homepi_extensionjson-file) in the manifest file must be specified.
-- It must to be classified with the topic [\#homepi-extension](https://github.com/topics/homepi-extension).
+- The [`manifest.json`](#the-manifestjson-file)file must be located in the root of repository's default branch. 
+- All [required fields](#the-manifestjson-file) in the manifest file must be specified.
+- The repository must to be classified with the topic [\#homepi-extension](https://github.com/topics/homepi-extension).
 
-More information about the manifest file can be found [here](#the-homepi_extensionjson-file). Extensions can add both [features](#features) and [hooks](#hooks), more information about them can be found below.
+More information about the manifest file can be found [here](#the-manifestjson-file). Extensions can add both [features](#features) and [hooks](#hooks), more information about them can be found below.
 
 # Features
 Features add new things to homePi, such as dashboard widgets or settings:
@@ -20,8 +20,8 @@ Hooks are called when a certain event occurs, for example the change of a device
 - devices/value_changed - Called when the value of a device was changed.
 - recordings/recorded - Called when the value of a sensor was recorded.
 
-# The homePi_extension.json file
-The `homePi_extension.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
+# The manifest.json file
+The `manifest.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
 
 ### name*
 string - A string to identify the extension.\
@@ -55,5 +55,5 @@ extension/
 │       └── ...
 ├── LICENSE
 ├── README.md
-└── homePi_extension.json
+└── manifest.json
 ```
