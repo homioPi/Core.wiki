@@ -7,7 +7,7 @@ The `main.php` (or `main.html`) file contains the widget's HTML-part (content). 
 The `widget.css` file contains all styles for the widget. Only plain [CSS](https://www.w3schools.com/css/) can be used. There is no need to 'scope' the styles, homePi will handle this for you.
 
 ## The widget.js file
-The `widget.js` file contains all the [Javascript](https://www.w3schools.com/js/) code for the widget. The use [jQuery](https://jquery.com/) is supported.
+The `widget.js` file contains all the [Javascript](https://www.w3schools.com/js/) code for the widget. The use of [jQuery](https://jquery.com/) is supported.
 
 All contents of the `widget.js` file should be wrapped in a [class](https://www.w3schools.com/js/js_classes.asp). The name of the class doesn't need to by anything specific, but we recommend using `Widget`. The constructor is called when the widget is being loaded, with the widget element passed as the first argument.
 
