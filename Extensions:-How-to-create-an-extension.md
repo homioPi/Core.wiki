@@ -2,7 +2,7 @@
 To create an extension, you need to [create a Github repository](https://docs.github.com/en/get-started/quickstart/create-a-repo). The repository needs to meet the following requirements:
 
 - The visibility must be set to public.
-- The [`manifest.json`](#the-manifestjson-file)file must be located in the root of repository's default branch. 
+- The [`manifest.json`](#the-manifestjson-file) file must be located in the root of repository's default branch. 
 - All [required fields](#the-manifestjson-file) in the manifest file must be specified.
 - The repository must to be classified with the topic [\#homepi-extension](https://github.com/topics/homepi-extension).
 
