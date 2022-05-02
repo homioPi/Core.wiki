@@ -1,7 +1,7 @@
 Available hooks: `devices/value_change`.\
 Available fields: 
-- string `deviceId` - The ID of the related device. 
-- string `deviceValue` - The value of the related device.
+- `string` deviceId - The ID of the related device. 
+- `string` deviceValue - The value of the related device.
 
 An example `main.php` file might look like this:
 ```
