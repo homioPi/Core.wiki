@@ -4,12 +4,12 @@ To create an extension, you need to [create a Github repository](https://docs.gi
 - The visibility must be set to public.
 - The [`manifest.json`](#the-manifestjson-file) file must be located in the root of repository's default branch. 
 - All [required fields](#the-manifestjson-file) in the manifest file must be specified.
-- The repository must to be classified with the topic [\#homepi-extension](https://github.com/topics/homepi-extension).
+- The repository must to be classified with the topic [\#homiopi-extension](https://github.com/topics/homiopi-extension).
 
 More information about the manifest file can be found [here](#the-manifestjson-file). Extensions can add both [features](#features) and [hooks](#hooks), more information about them can be found below.
 
 # Features
-Features add new things to homePi, such as dashboard widgets or settings:
+Features add new things, such as dashboard widgets or settings:
 - [[dashboard/widgets|Dashboard: How to create a widget]] - Contains new widgets, which the user can add to their dashboard.
 - settings/settings - Contains new settings.
 - pages/pages - Contains new pages to add.
