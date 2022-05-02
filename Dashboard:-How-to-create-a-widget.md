@@ -4,7 +4,7 @@ In order to create a dashboard widget, you need to create an extension. More inf
 The `main.php` (or `main.html`) file contains the widget's HTML-part (content). The content of the widget can be made dynamic using [PHP](https://php.net/). Please note that PHP is not supported (and thus will be rendered as plain text) when using the `.html` extension.
 
 ## The widget.css file
-The `widget.css` file contains all styles for the widget. Only plain [CSS](https://www.w3schools.com/css/) can be used. There is no need to 'scope' the styles, homePi will handle this for you.
+The `widget.css` file contains all styles for the widget. Only plain [CSS](https://www.w3schools.com/css/) can be used. There is no need to 'scope' the styles, this will be handled this for you.
 
 ## The widget.js file
 The `widget.js` file contains all the [Javascript](https://www.w3schools.com/js/) code for the widget. The use of [jQuery](https://jquery.com/) is supported.
