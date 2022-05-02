@@ -17,6 +17,7 @@ Features add new things, such as dashboard widgets or settings:
 
 # Hooks
 Hooks are called when a certain event occurs, for example the change of a device's value. The constanst called `HOOK` contains the information about the hook. The following fields are always present:
+- extension_id - The id of the extension to which the hook belongs.
 - hook_group - The group to which hook belongs, e.g. `devices`, `recordings` or `pages`.
 - hook_type  - The type of hook, e.g. `devices/value_change`, `recordings/record` or `pages/page`.
 
