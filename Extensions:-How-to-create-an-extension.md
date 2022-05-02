@@ -16,10 +16,12 @@ Features add new things, such as dashboard widgets or settings:
 - devices/handlers - Contains new device handlers which will help the user to control their devices.
 
 # Hooks
-Hooks are called when a certain event occurs, for example the change of a device's value. The constanst called `HOOK` contains the information about the hook. The following fields are always present:
-- `string` extension_id - The id of the extension to which the hook belongs.
+Hooks are called when a certain event occurs, for example the change of a device's value. The object called `$HOOK` (case sensitive) contains the information about the hook. The following fields are always present:
+- `string` extension_id - The id of the related extension (the extension to which the hook belongs).
+- `string` extensino - The related extension as an object.
 - `string` hook_group - The group to which hook belongs, e.g. `devices`, `recordings` or `pages`.
 - `string` hook_type  - The type of hook, e.g. `devices/value_change`, `recordings/record` or `pages/page`.
+- `string` hook_name - The name of the folder where the hook is located.
 
 # The manifest.json file
 The `manifest.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
