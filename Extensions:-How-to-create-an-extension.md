@@ -23,8 +23,7 @@ Hooks are called when a certain event occurs, for example the change of a device
 - `string` hook_type  - The type of hook, e.g. `devices/value_change`, `recordings/record` or `pages/page`.
 - `string` hook_name - The name of the folder where the hook is located.
 
-Data can be stored by using the `$HOOK->setData($YOURDATA)` method.\
-The same data can be retrieved by using the `$hook->getData()` method.
+Data can be stored by using the `$HOOK->setData($DATA)` method.\ The same data can be retrieved by using the `$hook->getData()` method.
 
 # The manifest.json file
 The `manifest.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
