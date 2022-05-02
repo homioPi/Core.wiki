@@ -6,11 +6,8 @@ Available fields:
 An example `main.php` file might look like this:
 ```
 <?php 
-    $device_id    = HOOK['device_id'];
-    $device_value = HOOK['device_value'];
-
     // Construct class
-    $device       = new \HomeoPi\Devices\Device($device_id);
+    $device = new \HomeoPi\Devices\Device(HOOK['device_id']);
     
     // Set the name of the device to the current date and time
     $device->setProperty('name', date('Y-m-d H:i:s'));
