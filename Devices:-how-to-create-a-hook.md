@@ -12,8 +12,8 @@ An example `main.php` file might look like this:
     // Set the name of the device to the current date and time
     $device->setProperty('name', date('Y-m-d H:i:s'));
 
-    // Get hook data
-    $data = $HOOK->getData();
+    // Get hook data (use an empty array as fallback if no data was found)
+    $data = $HOOK->getData() ?? array();
     
     // Add this change to the array
     array_push($data, "Device {$device->getProperty('name')} was changed!");
