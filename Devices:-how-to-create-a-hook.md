@@ -7,7 +7,7 @@ An example `main.php` file might look like this:
 ```
 <?php 
     // Construct class
-    $device = new \HomeoPi\Devices\Device(HOOK['device_id']);
+    $device = new \HomioPi\Devices\Device(HOOK['device_id']);
     
     // Set the name of the device to the current date and time
     $device->setProperty('name', date('Y-m-d H:i:s'));
