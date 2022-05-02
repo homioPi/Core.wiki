@@ -16,9 +16,18 @@ Features add new things, such as dashboard widgets or settings:
 - devices/handlers - Contains new device handlers which will help the user to control their devices.
 
 # Hooks
-Hooks are called when a certain event occurs, for example the change of a device's value:
-- devices/value_changed - Called when the value of a device was changed.
-- recordings/recorded - Called when the value of a sensor was recorded.
+Hooks are called when a certain event occurs, for example the change of a device's value. When the hook is called, the constanst called `HOOK` contains the information about the hook. The available fields in this constant differ per group:
+
+### devices
+`string` device_id - Device id of the related device.
+`mixed` device_value - Current value of the related device.
+
+### recordings
+`string` device_id - Device id of the recorded device.
+`array` recording_data - Response from the recorded device's recording handler.
+
+### pages
+`string` page_id - Page id of the related page.
 
 # The manifest.json file
 The `manifest.json` file lets homePi know more about the extension. All fields are listed below. Those marked with an asterisk (*) are required.
