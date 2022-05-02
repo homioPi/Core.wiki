@@ -19,11 +19,11 @@ Features add new things, such as dashboard widgets or settings:
 Hooks are called when a certain event occurs, for example the change of a device's value. When the hook is called, the constanst called `HOOK` contains the information about the hook. The available fields in this constant differ per group:
 
 ### devices
-`string` device_id - Device id of the related device.
+`string` device_id - Device id of the related device.\
 `mixed` device_value - Current value of the related device.
 
 ### recordings
-`string` device_id - Device id of the recorded device.
+`string` device_id - Device id of the recorded device.\
 `array` recording_data - Response from the recorded device's recording handler.
 
 ### pages
